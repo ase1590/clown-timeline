@@ -1,0 +1,46 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Chewy&family=Ribeye+Marrow&display=swap" rel="stylesheet">
+  <title>Clown Timeline</title>
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="stylesheet" type="text/css" href="style.css">
+  <style>
+    body, html { margin: 0; padding: 0; height: 100%; }
+    #openseadragon-viewer { width: 100%; height: 100%; background-color: black; }
+  </style>
+</head>
+<body>
+<div id="title-bar">
+    <svg width="500" height="135" viewBox="0 0 500 75">
+      <defs>
+        <path id="curvePath" 
+              d="M 30,70 a 200,30 0 0,1 450,0"
+              fill="none" 
+              stroke="transparent" /> 
+      </defs>
+
+      <text fill="#fcfa6d" class="glowing-text" style="font-family: 'Ribeye Marrow', system-ui; font-size: 36px; letter-spacing: 5px;">
+        <textPath href="#curvePath" startOffset="50%" text-anchor="middle">
+          CLOWN TIMELINE
+        </textPath>
+      </text>
+    </svg>
+  </div>
+  <div id="openseadragon-viewer"></div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.1/openseadragon.min.js"></script>
+  <script>
+    var viewer = OpenSeadragon({
+      id: "openseadragon-viewer",
+      prefixUrl: "https://cdn.jsdelivr.net/gh/Benomrans/openseadragon-icons@main/images/",
+      maxZoomPixelRatio: 3,
+      drawer: 'canvas',
+      tileSources: "clowntimeline_image.dzi"
+    });
+  </script>
+</body>
+</html>
