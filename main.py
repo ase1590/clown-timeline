@@ -1,4 +1,4 @@
-# Be sure to export the Clown Timeline png as 300%% zoom
+# Be sure to export the Clown Timeline png as 300% zoom
 import pyvips
 import os
 
