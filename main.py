@@ -15,7 +15,7 @@ def generate_clown_tiles(input_path):
         # This will create:
         # 1. clowntimeline_image.dzi
         # 2. clowntimeline_image_files/ (the folder containing the pyramid)
-        image.dzsave(output_base, suffix='.jpg', overlap=1, tile_size=254)
+        image.dzsave(output_base, suffix='.png', overlap=1, tile_size=254)
 
         print("Done!")
         print(f"Metadata: {output_base}.dzi")
