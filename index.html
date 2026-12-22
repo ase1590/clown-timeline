@@ -2,6 +2,7 @@
 <!DOCTYPE html>
 <html>
 <head>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Chewy&display=swap" rel="stylesheet">
@@ -10,8 +11,9 @@
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="stylesheet" type="text/css" href="style.css">
   <style>
-    body, html { margin: 0; padding: 0; height: 100%; }
-    #openseadragon-viewer { width: 100%; height: 100%; background-color: black; }
+    body, html { margin: 0; padding: 0; height: 100%; background-color: #000000; }
+    body { display: flex; flex-direction: column; }
+    #openseadragon-viewer { flex: 1 1 auto; min-height: 0; width: 100%; background-color: black; }
   </style>
 </head>
 <body>
@@ -32,15 +34,104 @@
     </svg>
   </div>
   <div id="openseadragon-viewer"></div>
+  <section id="view-link-list" hidden>
+    <h1>Link List</h1>
+    <!-- Generated from list.txt -->
+    <ul>
+      <li><a href="https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina" target="_blank" rel="noopener noreferrer">North Carolina megaflood</a></li>
+      <li><a href="https://www.livescience.com/planet-earth/nuclear-energy/physicists-solve-nuclear-fusion-mystery-with-mayonnaise" target="_blank" rel="noopener noreferrer">Mayo boosts nuclear fusion</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/Luce_(mascot)" target="_blank" rel="noopener noreferrer">Catholic anime mascot</a></li>
+      <li><a href="https://www.npr.org/sections/shots-health-news/2025/03/14/nx-s1-5325301/dr-oz-medicare-medicaid-cms-trump" target="_blank" rel="noopener noreferrer">Dr. Oz picked for Medicaid admin</a></li>
+      <li><a href="https://www.reuters.com/business/media-telecom/chinese-hack-us-telecoms-compromised-more-firms-than-previously-known-wsj-says-2025-01-05/" target="_blank" rel="noopener noreferrer">China compromises US telecoms</a></li>
+      <li><a href="https://www.forbes.com/sites/daveywinder/2025/01/08/gayfemboy-0-day-router-attacks-ongoing-what-you-need-to-know/" target="_blank" rel="noopener noreferrer">Forbes writes about Gayfemboy 0-day</a></li>
+      <li><a href="https://www.pbs.org/newshour/show/how-elon-musk-gained-so-much-power-in-the-trump-administration" target="_blank" rel="noopener noreferrer">President Musk memes begin</a></li>
+      <li><a href="https://www.reuters.com/world/us/with-cocktails-snoop-dogg-crypto-industry-celebrates-trump-inauguration-2025-01-18/" target="_blank" rel="noopener noreferrer">Crypto Inaugeration ball with Trump &amp; Snoop Dogg</a></li>
+      <li><a href="https://www.npr.org/2025/01/29/nx-s1-5270893/doge-united-states-digital-service-elon-musk-usds-trump-white-house-eop-omb" target="_blank" rel="noopener noreferrer">Elon Creates D.O.G.E. in the govt.</a></li>
+      <li><a href="https://www.npr.org/2025/01/21/nx-s1-5270051/trump-pardons-dark-web-marketplace-creator-ross-ulbricht" target="_blank" rel="noopener noreferrer">Silk Road Ross Ulbricht pardoned</a></li>
+      <li><a href="https://apnews.com/article/tariffs-timeline-trade-war-trump-canada-mexico-china-a9d714eea677488ef9397547d838dbd0" target="_blank" rel="noopener noreferrer">TARIFF WARS</a></li>
+      <li><a href="https://www.yahoo.com/entertainment/kanye-thanks-adam-sandler-antisemitic-001249651.html" target="_blank" rel="noopener noreferrer">Ye escalates his inner nazi then thanks Adam Sandler for the love. Nazi cycle breaks.</a></li>
+      <li><a href="https://www.npr.org/2025/06/05/nx-s1-5424457/trump-and-musk-have-a-very-public-break-up" target="_blank" rel="noopener noreferrer">Elon and Trump have a messy break up</a></li>
+      <li><a href="https://www.npr.org/2025/06/14/nx-s1-5432708/no-kings-protests-military-parade" target="_blank" rel="noopener noreferrer">Massive "No Kings" protests</a></li>
+      <li><a href="https://www.npr.org/2025/06/21/nx-s1-5440330/trump-mobile-the-latest-venture-from-the-president-launches" target="_blank" rel="noopener noreferrer">Trump phone service and phone announced &amp; Rizz Mobile existing</a></li>
+      <li><a href="https://www.cnn.com/world/live-news/israel-iran-us-strikes-06-23-25-intl-hnk" target="_blank" rel="noopener noreferrer">USA bombs Iran then ceasefire called</a></li>
+      <li><a href="https://www.youtube.com/watch?v=vQszKkN6Jb0" target="_blank" rel="noopener noreferrer">Homestuck animation in the works</a></li>
+      <li><a href="https://www.forbes.com/sites/paultassi/2025/08/16/everythings-coming-up-roblox-as-chris-hansen-and-schlep-dig-into-its-predator-problem/" target="_blank" rel="noopener noreferrer">Chris Hansen plans Roblox investigation</a></li>
+      <li><a href="https://www.eset.com/us/about/newsroom/research/eset-discovers-promptlock-the-first-ai-powered-ransomware/" target="_blank" rel="noopener noreferrer">AI powered PromptLock ransomware</a></li>
+      <li><a href="https://www.theatlantic.com/technology/archive/2025/09/charlie-kirk-assassination-online-reaction/684201/" target="_blank" rel="noopener noreferrer">Charlie Kirk shot by "OwO whats this" engraved bullet</a></li>
+      <li><a href="https://www.pbs.org/newshour/health/reupping-unproven-claims-about-tylenol-kennedy-claims-a-link-between-circumcision-and-autism" target="_blank" rel="noopener noreferrer">RFK declares Tylenol &amp; circumcision causes autism</a></li>
+      <li><a href="https://news4sanantonio.com/news/instagram/homeland-security-uses-pokemon-theme-in-social-media-post-to-highlight-apprehensions" target="_blank" rel="noopener noreferrer">Homeland Security posts Most Wanted Criminals Pokemon Cards</a></li>
+      <li><a href="https://www.politico.com/news/2025/10/03/newsom-plays-fortnite-talks-kamala-harris-snoop-dogg-and-how-dems-lost-young-men-00594191" target="_blank" rel="noopener noreferrer">Gavin Newsom Fortnite Stream</a></li>
+      <li><a href="https://www.npr.org/2025/11/05/nx-s1-5598315/government-shutdown-longest-history" target="_blank" rel="noopener noreferrer">Govt shutdown reaches new record length</a></li>
+      <li><a href="https://www.npr.org/2025/10/12/nx-s1-5572400/china-vows-stand-firm-against-trumps-100-tariff-threat" target="_blank" rel="noopener noreferrer">Extra China tariffs</a></li>
+      <li><a href="https://www.bbc.com/news/articles/cly1qrl9l1qo" target="_blank" rel="noopener noreferrer">Former Binance CEO pardoned</a></li>
+      <li><a href="https://www.thedailybeast.com/white-house-posts-unhinged-mcdonalds-themed-propaganda" target="_blank" rel="noopener noreferrer">White House posts McDonalds meme</a></li>
+      <li><a href="https://www.cnn.com/2025/11/19/tech/folotoy-kumma-ai-bear-scli-intl" target="_blank" rel="noopener noreferrer">AI enabled teddy bear gives BDSM advice, then canceled</a></li>
+      <li><a href="https://www.npr.org/2025/12/15/nx-s1-5644927/trump-rob-reiner-death-truth-social" target="_blank" rel="noopener noreferrer">Trump claims Rob Reiner died of Trump Derangement</a></li>
+      <li><a href="https://kotaku.com/modretro-anduril-chromatic-attack-drone-metal-luckey-2000654868" target="_blank" rel="noopener noreferrer">Anduril makes attack drone metal retro handheld</a></li>
+      <li><a href="https://www.youtube.com/watch?v=COZcKrUx1Ts" target="_blank" rel="noopener noreferrer">Weird Al sings the RATM song Killing In The Name</a></li>
+      <li><a href="https://www.youtube.com/watch?v=5lYsO4k7OIY" target="_blank" rel="noopener noreferrer">GamersNexus covers Palantir</a></li>
+      <li><a href="https://www.chathamhouse.org/2026/01/us-attacks-venezuela-and-maduro-captured-early-analysis-chatham-house-experts" target="_blank" rel="noopener noreferrer">Trump claims US will run Venezuala Venezuala invaded Maduro captured</a></li>
+      <li><a href="https://www.cbsnews.com/news/airspace-closure-followed-spat-over-drone-related-tests-and-party-balloon-shoot-down-sources-say/" target="_blank" rel="noopener noreferrer">USA shuts down airport for fear of drone, turns out to be party balloon</a></li>
+      <li><a href="https://www.cve.org/CVERecord?id=CVE-2026-20841" target="_blank" rel="noopener noreferrer">Notepad.exe exploit CVE</a></li>
+      <li><a href="https://www.rusi.org/explore-our-research/publications/commentary/strait-hormuz-problem-what-securing-waterway-actually-requires" target="_blank" rel="noopener noreferrer">Iran USA Military engagement &amp; threats over the strait</a></li>
+      <li><a href="https://www.amjmed.com/article/S0002-9343(26)00217-2/fulltext" target="_blank" rel="noopener noreferrer">"Skibidi chest pain" cited in journal of medicine</a></li>
+      <li><a href="https://www.npr.org/2026/04/20/nx-s1-5791726/the-onion-satirical-takeover-infowars-new-plan" target="_blank" rel="noopener noreferrer">The Onion reaches deal to take over Infowars</a></li>
+      <li><a href="https://au.rollingstone.com/culture/culture-news/firing-squad-executions-justice-department-94082" target="_blank" rel="noopener noreferrer">Justice Dept. plans readopting firing squads</a></li>
+      <li><a href="https://www.npr.org/2026/06/03/nx-s1-5843359/white-house-gov-website-alien-immigration" target="_blank" rel="noopener noreferrer">Dept of War posts a UFO website to further distract people from news</a></li>
+      <li><a href="https://www.youtube.com/watch?v=UU_m_NYXCek" target="_blank" rel="noopener noreferrer">The cartoon Rejected by Don Hertzfeldt gets a 1080p remake</a></li>
+      <li><a href="https://www.forbes.com/sites/conormurray/2026/05/28/white-house-remembers-slain-gorilla-harambe-as-a-legend-on-tenth-anniversary-of-death/" target="_blank" rel="noopener noreferrer">White house X account posts Harambe on 10th anniversary of death</a></li>
+      <li><a href="https://en.wikipedia.org/wiki/UFC_Freedom_250" target="_blank" rel="noopener noreferrer">White house UFC fight</a></li>
+      <li><a href="https://group.softbank/media/Project/sbg/sbg/pdf/ir/investors/shareholders/2026/shareholders-meeting_46_05_en.pdf" target="_blank" rel="noopener noreferrer">Unhinged 2026 46th Softbank investor presentation</a></li>
+      <li><a href="https://bsky.app/profile/bencollins.bsky.social/post/3mpkefhsvok2s" target="_blank" rel="noopener noreferrer">Palantir stock spikes from The Onion article</a></li>
+      <li><a href="https://www.sfgate.com/national-parks/article/marmot-researchers-make-onlyfans-22357723.php" target="_blank" rel="noopener noreferrer">Nature researchers turn to onlyfans after funding dries up (OnlyMarms)</a></li>
+      <li><a href="https://www.youtube.com/watch?v=X4QxZkK4mq4" target="_blank" rel="noopener noreferrer">Air Bud movie reboot</a></li>
+      <li><a href="https://www.npr.org/2026/09/04/g-s1-142045/white-house-arcade-games-maga-tetris" target="_blank" rel="noopener noreferrer">White House site releases MAGA video games</a></li>
+      <li><a href="https://www.military.com/influencer-brothers-jake-logan-paul-paid-visit-to-the-pentagon-people-have-questions" target="_blank" rel="noopener noreferrer">Logan &amp; Jake Paul invited to White House</a></li>
+      <li><a href="https://www.npr.org/2026/09/22/nx-s1-5977768/trump-tv-media-ban-white-house" target="_blank" rel="noopener noreferrer">Trump TV launched on White House Site</a></li>
+      <li><a href="https://kotaku.com/grand-theft-auto-6-south-park-america-dog-poop-video-2000750987" target="_blank" rel="noopener noreferrer">South Park leaks new GTA VI footage</a></li>
+      <li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-83844" target="_blank" rel="noopener noreferrer">Microsoft Paint CVE</a></li>
+      <li><a href="https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it" target="_blank" rel="noopener noreferrer">USA opens stocks market to 23/5 trading</a></li>
+      <li><a href="https://medwatch.com/News/Pharma___Biotech/article19948020.ece" target="_blank" rel="noopener noreferrer">RFK Jr. Approves bleach trial for cancer</a></li>
+    </ul>
+  </section>
+  <nav id="page-tabs" role="tablist" aria-label="Site views">
+    <button type="button" role="tab" id="tab-timeline" aria-controls="openseadragon-viewer" aria-selected="true" class="tab-button active">Clown Timeline</button>
+    <button type="button" role="tab" id="tab-links" aria-controls="view-link-list" aria-selected="false" class="tab-button">Link List</button>
+  </nav>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/openseadragon/5.0.1/openseadragon.min.js"></script>
   <script>
     var viewer = OpenSeadragon({
       id: "openseadragon-viewer",
+      navigationControlAnchor: OpenSeadragon.ControlAnchor.BOTTOM_LEFT,
       prefixUrl: "https://cdn.jsdelivr.net/gh/Benomrans/openseadragon-icons@main/images/",
       maxZoomPixelRatio: 3,
       drawer: 'canvas',
       tileSources: "clowntimeline_image.dzi"
     });
+
+    // Lift the bottom-left control dock above the fixed tab bar
+    viewer.navControl.style.transform = "translate(10px, -84px)";
+
+    var timelineView = document.getElementById("openseadragon-viewer");
+    var linkListView = document.getElementById("view-link-list");
+    var tabTimeline = document.getElementById("tab-timeline");
+    var tabLinks = document.getElementById("tab-links");
+
+    function switchTab(view) {
+      var showTimeline = view === "timeline";
+      timelineView.hidden = !showTimeline;
+      linkListView.hidden = showTimeline;
+      tabTimeline.classList.toggle("active", showTimeline);
+      tabLinks.classList.toggle("active", !showTimeline);
+      tabTimeline.setAttribute("aria-selected", String(showTimeline));
+      tabLinks.setAttribute("aria-selected", String(!showTimeline));
+      if (showTimeline) {
+        viewer.update();
+      }
+    }
+
+    tabTimeline.addEventListener("click", function () { switchTab("timeline"); });
+    tabLinks.addEventListener("click", function () { switchTab("links"); });
   </script>
 </body>
 </html>
