@@ -20,10 +20,10 @@
 <div id="title-bar">
     <svg width="500" height="135" viewBox="0 0 500 75">
       <defs>
-        <path id="curvePath" 
+        <path id="curvePath"
               d="M 30,70 a 200,30 0 0,1 450,0"
-              fill="none" 
-              stroke="transparent" /> 
+              fill="none"
+              stroke="transparent" />
       </defs>
 
       <text fill="#fcfa6d" class="glowing-text" style="font-family: 'Ribeye Marrow', system-ui; font-size: 36px; letter-spacing: 5px;">
@@ -35,9 +35,15 @@
   </div>
   <div id="openseadragon-viewer"></div>
   <section id="view-link-list" hidden>
-    <h1>Link List</h1>
+    <div class="link-list-header">
+      <h1>Link List</h1>
+      <nav id="link-list-tabs" role="tablist" aria-label="Link lists">
+        <button type="button" role="tab" id="link-tab-main" aria-controls="link-list-main" aria-selected="true" class="link-list-tab-button active">Main</button>
+        <button type="button" role="tab" id="link-tab-hyper" aria-controls="link-list-hyper" aria-selected="false" class="link-list-tab-button">Hyper Gambling</button>
+      </nav>
+    </div>
     <!-- Generated from list.txt -->
-    <ul>
+    <ul id="link-list-main" role="tabpanel" aria-labelledby="link-tab-main">
       <li><a href="https://en.wikipedia.org/wiki/Effects_of_Hurricane_Helene_in_North_Carolina" target="_blank" rel="noopener noreferrer">North Carolina megaflood</a></li>
       <li><a href="https://www.livescience.com/planet-earth/nuclear-energy/physicists-solve-nuclear-fusion-mystery-with-mayonnaise" target="_blank" rel="noopener noreferrer">Mayo boosts nuclear fusion</a></li>
       <li><a href="https://en.wikipedia.org/wiki/Luce_(mascot)" target="_blank" rel="noopener noreferrer">Catholic anime mascot</a></li>
@@ -90,8 +96,22 @@
       <li><a href="https://www.npr.org/2026/09/22/nx-s1-5977768/trump-tv-media-ban-white-house" target="_blank" rel="noopener noreferrer">Trump TV launched on White House Site</a></li>
       <li><a href="https://kotaku.com/grand-theft-auto-6-south-park-america-dog-poop-video-2000750987" target="_blank" rel="noopener noreferrer">South Park leaks new GTA VI footage</a></li>
       <li><a href="https://nvd.nist.gov/vuln/detail/cve-2026-83844" target="_blank" rel="noopener noreferrer">Microsoft Paint CVE</a></li>
-      <li><a href="https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it" target="_blank" rel="noopener noreferrer">USA opens stocks market to 23/5 trading</a></li>
       <li><a href="https://medwatch.com/News/Pharma___Biotech/article19948020.ece" target="_blank" rel="noopener noreferrer">RFK Jr. Approves bleach trial for cancer</a></li>
+    </ul>
+    <ul id="link-list-hyper" role="tabpanel" aria-labelledby="link-tab-hyper" hidden>
+      <li><a href="https://www.bbc.com/news/articles/cly1qrl9l1qo" target="_blank" rel="noopener noreferrer">Former Binance CEO Pardoned</a></li>
+      <li><a href="https://www.forbes.com/2009/09/22/gold-bubble-commodities-intelligent-investing-inflation.html" target="_blank" rel="noopener noreferrer">Gold prices inflate into a bubble making it clear no real hedge exists</a></li>
+      <li><a href="https://www.theglobeandmail.com/investing/markets/stocks/DJT/pressreleases/3740154/truth-social-pivots-cryptocom-deal-to-marketing-partnership/" target="_blank" rel="noopener noreferrer">Crypto.com Truth Social prediction market partnership</a></li>
+      <li><a href="https://www.cnn.com/2025/10/11/business/trump-tariffs-crypto-selloff" target="_blank" rel="noopener noreferrer">Massive crypto sell-off</a></li>
+      <li><a href="https://www.sportico.com/business/sports-betting/2025/south-park-kalshi-polymarket-prediction-episode-1234871979/" target="_blank" rel="noopener noreferrer">South Park makes jokes about Polymarket and memecoins</a></li>
+      <li><a href="https://www.cnn.com/2025/12/11/business/cryptocurrency-do-kwon-fraud-sentencing-intl-hnk" target="_blank" rel="noopener noreferrer">Do Kwon imprisoned</a></li>
+      <li><a href="https://aftermath.site/gameshub-clickout-media-seo-gambling-ai/" target="_blank" rel="noopener noreferrer">Escapist tabloid posts gambling videos</a></li>
+      <li><a href="https://www.theinformation.com/briefings/polymarket-launches-bets-housing-prices" target="_blank" rel="noopener noreferrer">Polymarket adds betting on home prices in popular towns</a></li>
+      <li><a href="https://finance.yahoo.com/markets/options/articles/sec-eliminates-25-000-pattern-050417843.html" target="_blank" rel="noopener noreferrer">SEC removes $25k restriction on day trading</a></li>
+      <li><a href="https://www.marketplace.org/story/2026/07/01/prediction-markets-for-wildfires-raise-ethical-questions" target="_blank" rel="noopener noreferrer">Prediction markets allow betting on wildfires</a></li>
+      <li><a href="https://www.yahoo.com/news/politics/articles/california-bans-public-officials-issuing-101625711.html" target="_blank" rel="noopener noreferrer">California bans govt official created meme coins</a></li>
+      <li><a href="https://www.marketing-interactive.com/9gag-memeland-banks-on-hide-the-pain-arnold-to-promote-memecoin-launch" target="_blank" rel="noopener noreferrer">9GAG CEO creates and allegedly rugpulls a memecoin</a></li>
+      <li><a href="https://www.npr.org/2026/12/06/nx-s1-6064919/why-23-5-could-redefine-stock-trading-as-we-know-it" target="_blank" rel="noopener noreferrer">USA opens stocks market to 23/5 trading</a></li>
     </ul>
   </section>
   <nav id="page-tabs" role="tablist" aria-label="Site views">
@@ -132,6 +152,25 @@
 
     tabTimeline.addEventListener("click", function () { switchTab("timeline"); });
     tabLinks.addEventListener("click", function () { switchTab("links"); });
+
+    var linkListMain = document.getElementById("link-list-main");
+    var linkListHyper = document.getElementById("link-list-hyper");
+    var linkTabMain = document.getElementById("link-tab-main");
+    var linkTabHyper = document.getElementById("link-tab-hyper");
+
+    function switchLinkTab(view) {
+      var showMain = view === "main";
+      linkListMain.hidden = !showMain;
+      linkListHyper.hidden = showMain;
+      linkTabMain.classList.toggle("active", showMain);
+      linkTabHyper.classList.toggle("active", !showMain);
+      linkTabMain.setAttribute("aria-selected", String(showMain));
+      linkTabHyper.setAttribute("aria-selected", String(!showMain));
+      linkListView.scrollTop = 0;
+    }
+
+    linkTabMain.addEventListener("click", function () { switchLinkTab("main"); });
+    linkTabHyper.addEventListener("click", function () { switchLinkTab("hyper"); });
   </script>
 </body>
 </html>
