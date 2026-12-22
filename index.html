@@ -12,7 +12,7 @@
   <link rel="stylesheet" type="text/css" href="style.css">
   <style>
     body, html { margin: 0; padding: 0; height: 100%; background-color: #000000; }
-    body { display: flex; flex-direction: column; }
+    body { display: flex; flex-direction: column; overflow-y: auto; }
     #openseadragon-viewer { flex: 1 1 auto; min-height: 0; width: 100%; background-color: black; }
   </style>
 </head>
@@ -139,6 +139,7 @@
 
     function switchTab(view) {
       var showTimeline = view === "timeline";
+      window.scrollTo(0, 0);
       timelineView.hidden = !showTimeline;
       linkListView.hidden = showTimeline;
       tabTimeline.classList.toggle("active", showTimeline);
@@ -166,7 +167,7 @@
       linkTabHyper.classList.toggle("active", !showMain);
       linkTabMain.setAttribute("aria-selected", String(showMain));
       linkTabHyper.setAttribute("aria-selected", String(!showMain));
-      linkListView.scrollTop = 0;
+      window.scrollTo(0, 0);
     }
 
     linkTabMain.addEventListener("click", function () { switchLinkTab("main"); });
