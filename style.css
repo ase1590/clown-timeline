@@ -1,3 +1,11 @@
+/* OpenSeadragon gives its canvas tabIndex 0 and calls focus() on click,
+   so the browser draws a focus outline around the whole viewer.
+   Suppress it unconditionally: this browser also matches :focus-visible
+   on click, so a :focus-visible replacement outline would still show. */
+#openseadragon-viewer .openseadragon-canvas:focus {
+  outline: none;
+}
+
 #title-bar {
   /* In normal flow at the top; the viewer sits below it */
   flex: 0 0 75px;
